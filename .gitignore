@@ -1,0 +1,15 @@
+# Dependencias y build Next.js (no se suben a GitHub Pages)
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Mantener las fotos originales sin retocar solo en local (en GitHub van las versiones profesionales mejoradas)
+assets/img/edwin-perfil.jpg
+assets/img/equipo-soporte-onpe.jpg
+assets/img/operaciones-onpe-lima.jpg

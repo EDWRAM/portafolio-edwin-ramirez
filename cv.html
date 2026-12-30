@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Ejecutivo — Edwin Zenobio Ramírez Yarasca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --gold: #a67c1e;
+      --gold-bg: #fbf7ec;
+      --line: #e2e8f0;
+      --bg: #0b101b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 28px 16px 54px;
+    }
+
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: #f8fafc;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #d4af37, #f0d068);
+      color: #090d16;
+    }
+
+    .btn-outline {
+      background: rgba(255,255,255,0.08);
+      color: #f8fafc;
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .sheet {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .cv-header {
+      background: linear-gradient(135deg, #0b101d 0%, #162137 100%);
+      color: #f8fafc;
+      padding: 32px 38px;
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 26px;
+      align-items: center;
+      border-bottom: 4px solid #d4af37;
+    }
+
+    .cv-photo {
+      width: 112px;
+      height: 136px;
+      border-radius: 12px;
+      object-fit: cover;
+      object-position: center top;
+      border: 2px solid rgba(212, 175, 55, 0.65);
+    }
+
+    .cv-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.85rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.12;
+      margin-bottom: 6px;
+    }
+
+    .cv-headline {
+      color: #f0d068;
+      font-size: 0.96rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .cv-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 0.84rem;
+      color: #cbd5e1;
+    }
+
+    .cv-contact a {
+      color: #f8fafc;
+      text-decoration: none;
+    }
+
+    .cv-body {
+      padding: 30px 38px 36px;
+      display: grid;
+      grid-template-columns: 1.55fr 0.9fr;
+      gap: 32px;
+    }
+
+    .cv-section {
+      margin-bottom: 24px;
+    }
+
+    .cv-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-section-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      border-bottom: 1.5px solid var(--line);
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+    }
+
+    .summary-text {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .exp-block {
+      margin-bottom: 15px;
+    }
+
+    .exp-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .exp-role {
+      font-weight: 700;
+      font-size: 0.93rem;
+      color: var(--ink);
+    }
+
+    .exp-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--gold);
+      background: var(--gold-bg);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .exp-org {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin: 2px 0 5px;
+    }
+
+    .exp-bullets {
+      padding-left: 16px;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .exp-bullets li {
+      margin-bottom: 3px;
+    }
+
+    .skill-group {
+      margin-bottom: 14px;
+    }
+
+    .skill-group h4 {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .pill {
+      font-size: 0.75rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: #1e293b;
+      border: 1px solid #e2e8f0;
+      font-weight: 500;
+    }
+
+    .pill-gold {
+      background: var(--gold-bg);
+      color: #876314;
+      border-color: rgba(166, 124, 30, 0.25);
+    }
+
+    .edu-item {
+      margin-bottom: 12px;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .edu-item strong {
+      display: block;
+      color: var(--ink);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 720px) {
+      .cv-header {
+        grid-template-columns: 1fr;
+        text-align: center;
+        justify-items: center;
+      }
+      .cv-contact { justify-content: center; }
+      .cv-body { grid-template-columns: 1fr; padding: 24px; }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar { display: none; }
+      .sheet {
+        box-shadow: none;
+        border-radius: 0;
+        max-width: 100%;
+      }
+      .cv-header {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .exp-date, .pill, .pill-gold {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <strong>Vista CV Ejecutivo (Optimizado para PDF / Reclutadores)</strong>
+    </div>
+    <div class="toolbar-actions">
+      <a href="index.html" class="btn btn-outline">← Volver al Portafolio</a>
+      <button type="button" class="btn btn-gold" onclick="window.print()">Imprimir / Guardar PDF</button>
+    </div>
+  </div>
+
+  <article class="sheet">
+    <header class="cv-header">
+      <img src="assets/img/edwin-perfil-pro.jpg" alt="Edwin Zenobio Ramírez Yarasca" class="cv-photo">
+      <div>
+        <h1 class="cv-name">Edwin Zenobio Ramírez Yarasca</h1>
+        <div class="cv-headline">Bachiller en Ingeniería de Sistemas · Diseño Gráfico (Adobe &amp; CorelDRAW) · AutoCAD 2D/3D · Edición de Video · Operaciones &amp; Soporte TI</div>
+        <div class="cv-contact">
+          <span>📍 Lima, Perú (Remoto LATAM / Global y Presencial)</span>
+          <span>📞 <a href="tel:+51967013078">+51 967 013 078</a></span>
+          <span>✉️ <a href="mailto:edwramirezy@gmail.com">edwramirezy@gmail.com</a></span>
+          <span>✅ Disponibilidad Inmediata</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="cv-body">
+      <!-- Columna Principal -->
+      <div>
+        <section class="cv-section">
+          <h2 class="cv-section-title">Perfil Profesional</h2>
+          <p class="summary-text">
+            Bachiller en Ingeniería de Sistemas y Computación (<strong>2.º puesto en el ranking universitario UPLA</strong>) con estudios complementarios en Administración de Empresas (UNCP) y más de 20 años de experiencia comprobada en coordinación de operaciones, dirección de centros de soporte TI y docencia técnica. Combino sólidos fundamentos en desarrollo web y bases de datos (SQL Server, Supabase, PHP) con dominio creativo en <strong>CorelDRAW, Adobe Photoshop, Illustrator, InDesign, AutoCAD 2D/3D y Edición de Video</strong>. Orientado a resultados, puntualidad y trabajo autónomo en equipos remotos o presenciales.
+          </p>
+        </section>
+
+        <section class="cv-section">
+          <h2 class="cv-section-title">Experiencia Profesional Destacada</h2>
+
+          <div class="exp-block">
+            <div class="exp-top">
+              <span class="exp-role">Coordinador Distrital — Elecciones Generales 2026</span>
+              <span class="exp-date">Ene 2026 – Abr 2026</span>
+            </div>
+            <div class="exp-org">Oficina Nacional de Procesos Electorales (ONPE) · ODPE Tarma</div>
+            <ul class="exp-bullets">
+              <li>Dirección integral de operaciones distritales, gestión de personal en campo, control logístico y cumplimiento estricto de metas bajo alta presión.</li>
+            </ul>
+          </div>
+
+          <div class="exp-block">
+            <div class="exp-top">
+              <span class="exp-role">Coordinador y Asistente del Centro de Soporte — GOECOR</span>
+              <span class="exp-date">2018 – 2022</span>
+            </div>
+            <div class="exp-org">Oficina Nacional de Procesos Electorales (ONPE) · Sede Central Lima</div>
+            <ul class="exp-bullets">
+              <li>Ascendido de Asistente de Soporte T1 a Coordinador del Centro de Soporte GOECOR durante 4 campañas consecutivas (2021–2022).</li>
+              <li>Gestión de incidencias técnicas a escala nacional, monitoreo de indicadores, soporte a coordinadores y verificación de locales de votación.</li>
+              <li>Supervisor EIB en Evaluación Piloto MINEDU (Consorcio Universidad ESAN – Prisma, 2019).</li>
+            </ul>
+          </div>
+
+          <div class="exp-block">
+            <div class="exp-top">
+              <span class="exp-role">Jefe de Centro de Cómputo &amp; Docente en Computación</span>
+              <span class="exp-date">Nov 2016 – Ene 2018</span>
+            </div>
+            <div class="exp-org">SIDEEX PERÚ · Ministerio de Educación (OTIC)</div>
+            <ul class="exp-bullets">
+              <li>Administración de infraestructura tecnológica y enseñanza de informática aplicada y herramientas digitales en SIDEEX PERÚ.</li>
+              <li>Verificador de Equipos Informáticos y Tecnológicos en el Ministerio de Educación (OTIC, 2016).</li>
+            </ul>
+          </div>
+
+          <div class="exp-block">
+            <div class="exp-top">
+              <span class="exp-role">Coordinador de Operaciones, Monitoreo y Gestión</span>
+              <span class="exp-date">2013 – 2016</span>
+            </div>
+            <div class="exp-org">ONPE — ODPE Lima Sur, GOECOR, ORC Ica, Pisco, Huamanga y Junín</div>
+            <ul class="exp-bullets">
+              <li>Coordinador de Operaciones (ODPE Lima Sur – San Juan de Miraflores), Evaluador de Gestión y Asistente de Monitoreo y Control en Elecciones Generales 2016.</li>
+            </ul>
+          </div>
+
+          <div class="exp-block">
+            <div class="exp-top">
+              <span class="exp-role">Jefe de Proyectos, Logística, Cómputo y RR.HH.</span>
+              <span class="exp-date">2003 – 2012</span>
+            </div>
+            <div class="exp-org">COMALSEN S.R.L. · MANTTO S.A.C. · JR Servicios Mineros · DISA Electro Centro · RESET PC</div>
+            <ul class="exp-bullets">
+              <li>Proyectista y Jefe de Proyectos y Logística (COMALSEN S.R.L.); Jefe de Logística (MANTTO S.A.C.); Jefe de RR.HH. y Capacitación (JR Servicios Mineros).</li>
+              <li>Jefe del Centro de Cómputo (DISA Electro Centro S.A.) y Soporte Técnico de Hardware y Software (RESET PC).</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h2 class="cv-section-title">Proyectos Técnicos y Creativos Propios</h2>
+          <ul class="exp-bullets">
+            <li><strong>Plataforma Educativa ERY_CURSOS:</strong> Sistema web LMS con autenticación Supabase, 4 roles, políticas RLS, dashboards interactivos y chatbot EDW Bot.</li>
+            <li><strong>Seguridad BD Farmacia &amp; Sistema PHP:</strong> Automatización de Backup/Restore en SQL Server vía PowerShell y sistema web PHP con cifrado de credenciales.</li>
+            <li><strong>Identidad Visual "DOBLE E" &amp; Arte Digital:</strong> Branding vectorial en CorelDRAW/Illustrator, prototipo móvil UI y fotomontajes avanzados en Adobe Photoshop.</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Columna Lateral -->
+      <aside>
+        <section class="cv-section">
+          <h2 class="cv-section-title">Competencias Clave</h2>
+
+          <div class="skill-group">
+            <h4>Diseño Gráfico &amp; Editorial</h4>
+            <div class="pill-list">
+              <span class="pill pill-gold">CorelDRAW</span>
+              <span class="pill pill-gold">Adobe Photoshop</span>
+              <span class="pill pill-gold">Adobe Illustrator</span>
+              <span class="pill pill-gold">Adobe InDesign</span>
+              <span class="pill">Branding</span>
+              <span class="pill">Retoque Pro</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4>CAD &amp; Audiovisual</h4>
+            <div class="pill-list">
+              <span class="pill pill-gold">AutoCAD 2D y 3D</span>
+              <span class="pill pill-gold">Edición de Video</span>
+              <span class="pill">Planos Técnicos</span>
+              <span class="pill">Postproducción</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4>Ingeniería, Web &amp; Datos</h4>
+            <div class="pill-list">
+              <span class="pill">HTML5 / CSS3</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">PHP</span>
+              <span class="pill">SQL Server</span>
+              <span class="pill">Supabase</span>
+              <span class="pill">PowerShell</span>
+              <span class="pill">UX / UI</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4>Operaciones &amp; Gestión</h4>
+            <div class="pill-list">
+              <span class="pill">Soporte TI N1/N2</span>
+              <span class="pill">Excel / Access Adv.</span>
+              <span class="pill">Liderazgo</span>
+              <span class="pill">Logística</span>
+              <span class="pill">Docencia TI</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h2 class="cv-section-title">Formación Académica</h2>
+          <div class="edu-item">
+            <strong>Bachiller en Ingeniería de Sistemas y Computación</strong>
+            Universidad Peruana "Los Andes" (UPLA) — Huancayo<br>
+            <em>2.º puesto de 56 · 206/206 créditos · 20/20 en Diseño Gráfico, Web y Apps.</em>
+          </div>
+          <div class="edu-item">
+            <strong>Administración de Empresas (VI Ciclo)</strong>
+            Universidad Nacional del Centro del Perú (UNCP)
+          </div>
+          <div class="edu-item">
+            <strong>Certificaciones — PROCEDAT PERÚ</strong>
+            • AutoCAD 2D y 3D<br>
+            • Ofimática Avanzada (Word, Excel, Access, PowerPoint — 160 h)
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h2 class="cv-section-title">Idiomas &amp; Modalidad</h2>
+          <div class="edu-item">
+            <strong>Español:</strong> Nativo<br>
+            <strong>Inglés:</strong> Técnico / Intermedio (4 ciclos UPLA)<br>
+            <strong>Modalidad:</strong> Remoto, Híbrido o Presencial
+          </div>
+        </section>
+      </aside>
+    </div>
+  </article>
+</body>
+</html>

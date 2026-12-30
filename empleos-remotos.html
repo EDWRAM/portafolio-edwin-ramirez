@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro de Empleos Remotos Confiables — Edwin Ramírez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .hub-hero {
+      padding: calc(var(--nav-height) + 48px) 0 48px;
+      border-bottom: 1px solid var(--border-subtle);
+      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.12), transparent 55%);
+    }
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .job-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: var(--transition);
+    }
+    .job-card.hidden { display: none; }
+    .job-card:hover {
+      border-color: var(--accent-gold-border);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .job-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .job-badge {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-gold-soft);
+      color: var(--accent-gold-light);
+      border: 1px solid var(--accent-gold-border);
+    }
+    [data-theme="light"] .job-badge { color: var(--accent-gold); }
+    .job-badge.usd {
+      background: var(--accent-success-soft);
+      color: var(--accent-success);
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+    .job-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+    }
+    .job-card p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      flex-grow: 1;
+    }
+    .job-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .pitch-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .pitch-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+    .pitch-pre {
+      margin: 14px 0 18px;
+      padding: 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      white-space: pre-wrap;
+      line-height: 1.6;
+    }
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .safety-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+    .safety-card ul {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .safety-card li {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      padding-left: 18px;
+      position: relative;
+    }
+    .safety-card li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--accent-gold);
+      font-weight: 700;
+    }
+    .safety-card.warn li::before {
+      content: '⚠';
+      color: #f59e0b;
+    }
+    @media (max-width: 960px) {
+      .hub-grid, .pitch-grid, .safety-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">
+          <img src="assets/img/logo-doble-e.png" alt="Logo Doble E">
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Edwin Ramírez</span>
+          <span class="brand-sub">Centro de Empleo Remoto</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary btn-sm">← Volver al Portafolio</a>
+        <a href="cv.html" class="btn btn-primary btn-sm">Abrir CV PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hub-hero">
+      <div class="container">
+        <div class="section-kicker">Conexión Directa · Plataformas Verificadas</div>
+        <h1 class="section-title" style="max-width: 780px;">
+          Empleos remotos confiables filtrados para tu perfil profesional
+        </h1>
+        <p class="section-desc" style="max-width: 760px;">
+          Cada botón te conecta directamente a plataformas legítimas con búsquedas ya preparadas para tus especialidades: <strong>Diseño Gráfico (CorelDRAW / Adobe), AutoCAD 2D/3D, Edición de Video, Soporte TI y Desarrollo Web</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Directorio de Plataformas -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" aria-label="Filtrar plataformas de empleo">
+          <button class="filter-btn hub-filter active" type="button" data-cat="all">Todas las plataformas</button>
+          <button class="filter-btn hub-filter" type="button" data-cat="latam">LATAM &amp; Perú (Español)</button>
+          <button class="filter-btn hub-filter" type="button" data-cat="usd">Empresas Globales (Pago USD)</button>
+          <button class="filter-btn hub-filter" type="button" data-cat="freelance">Freelance (Diseño / CAD / Video)</button>
+        </div>
+
+        <div class="hub-grid">
+          <!-- Get on Board -->
+          <article class="job-card" data-hub-cat="latam">
+            <div class="job-top">
+              <span class="job-badge">LATAM · Verificada</span>
+              <span class="tag">Sueldo Transparente</span>
+            </div>
+            <h3>Get on Board</h3>
+            <p>La plataforma más confiable de tecnología, soporte TI, diseño gráfico y UX/UI en Latinoamérica (Perú, Chile, Colombia y remoto regional).</p>
+            <div class="job-links">
+              <a href="https://www.getonbrd.com/jobs/design-ux" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Vacantes Diseño ↗</a>
+              <a href="https://www.getonbrd.com/jobs/sysadmin-devops-qa" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Soporte / TI ↗</a>
+            </div>
+          </article>
+
+          <!-- LinkedIn Jobs -->
+          <article class="job-card" data-hub-cat="latam">
+            <div class="job-top">
+              <span class="job-badge">Perú &amp; LATAM</span>
+              <span class="tag">Filtro Remoto</span>
+            </div>
+            <h3>LinkedIn Jobs (Remoto)</h3>
+            <p>Ideal para postular directamente a agencias, estudios de arquitectura (AutoCAD) y áreas de TI. Enlaces prefiltrados en modalidad remota.</p>
+            <div class="job-links">
+              <a href="https://www.linkedin.com/jobs/search/?keywords=Dise%C3%B1ador%20Gr%C3%A1fico%20Corel%20Photoshop&f_WT=2" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Diseño Gráfico ↗</a>
+              <a href="https://www.linkedin.com/jobs/search/?keywords=AutoCAD%202D%203D%20remoto&f_WT=2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">AutoCAD ↗</a>
+              <a href="https://www.linkedin.com/jobs/search/?keywords=Soporte%20TI%20Remoto&f_WT=2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Soporte TI ↗</a>
+            </div>
+          </article>
+
+          <!-- Computrabajo y Bumeran Perú -->
+          <article class="job-card" data-hub-cat="latam">
+            <div class="job-top">
+              <span class="job-badge">Perú Formal</span>
+              <span class="tag">Planilla / RxH</span>
+            </div>
+            <h3>Computrabajo &amp; Bumeran Perú</h3>
+            <p>Portales formales líderes en Perú con ofertas remotas e híbridas para Diseño Gráfico, Dibujante AutoCAD, Editor de Video y Soporte Técnico.</p>
+            <div class="job-links">
+              <a href="https://pe.computrabajo.com/trabajo-de-disenador-grafico-desde-casa" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Computrabajo ↗</a>
+              <a href="https://www.bumeran.com.pe/empleos-modalidad-remoto-busqueda-diseno-grafico.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Bumeran Remoto ↗</a>
+            </div>
+          </article>
+
+          <!-- Remote Latinos / WeRemoto -->
+          <article class="job-card" data-hub-cat="usd">
+            <div class="job-top">
+              <span class="job-badge usd">Pago en USD</span>
+              <span class="tag">LATAM Nearshore</span>
+            </div>
+            <h3>WeRemoto &amp; Remote Latinos</h3>
+            <p>Portales curados que conectan talento latinoamericano con empresas de EE.UU. y Canadá en diseño gráfico, edición de video y soporte remoto.</p>
+            <div class="job-links">
+              <a href="https://www.weremoto.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">WeRemoto ↗</a>
+              <a href="https://www.remotelatinos.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Remote Latinos ↗</a>
+            </div>
+          </article>
+
+          <!-- We Work Remotely & Remote OK -->
+          <article class="job-card" data-hub-cat="usd">
+            <div class="job-top">
+              <span class="job-badge usd">Global · USD</span>
+              <span class="tag">Anywhere</span>
+            </div>
+            <h3>We Work Remotely &amp; Himalayas</h3>
+            <p>Las bolsas globales de empleo remoto más respetadas. Filtra por "Design", "Customer/Tech Support" y "Video" con etiqueta Worldwide o Americas.</p>
+            <div class="job-links">
+              <a href="https://weworkremotely.com/categories/remote-design-jobs" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">WWR Design ↗</a>
+              <a href="https://himalayas.app/jobs/worldwide/graphic-design" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Himalayas ↗</a>
+            </div>
+          </article>
+
+          <!-- Hireline -->
+          <article class="job-card" data-hub-cat="latam">
+            <div class="job-top">
+              <span class="job-badge">Tech LATAM</span>
+              <span class="tag">TI &amp; Digital</span>
+            </div>
+            <h3>Hireline</h3>
+            <p>Especializada en perfiles de sistemas, soporte técnico remoto, desarrollo web, bases de datos SQL y diseño digital para empresas de habla hispana.</p>
+            <div class="job-links">
+              <a href="https://hireline.io/remoto" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Explorar Hireline ↗</a>
+            </div>
+          </article>
+
+          <!-- Upwork -->
+          <article class="job-card" data-hub-cat="freelance">
+            <div class="job-top">
+              <span class="job-badge usd">Escrow Seguro · USD</span>
+              <span class="tag">AutoCAD / Video</span>
+            </div>
+            <h3>Upwork</h3>
+            <p>Excelente demanda internacional para <strong>AutoCAD 2D/3D Drafter</strong>, <strong>Video Editor</strong>, <strong>Adobe InDesign/Photoshop</strong> y soporte técnico. Protege tus pagos con Escrow.</p>
+            <div class="job-links">
+              <a href="https://www.upwork.com/nx/search/jobs/?q=AutoCAD%202D%203D" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">AutoCAD Jobs ↗</a>
+              <a href="https://www.upwork.com/nx/search/jobs/?q=Graphic%20Design%20Video%20Editing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Diseño &amp; Video ↗</a>
+            </div>
+          </article>
+
+          <!-- Workana -->
+          <article class="job-card" data-hub-cat="freelance">
+            <div class="job-top">
+              <span class="job-badge">Español · LATAM</span>
+              <span class="tag">Pago Garantizado</span>
+            </div>
+            <h3>Workana</h3>
+            <p>La plataforma freelance en español más fuerte de Latinoamérica. Muy activa en proyectos de CorelDRAW, Photoshop, InDesign, AutoCAD y edición de video.</p>
+            <div class="job-links">
+              <a href="https://www.workana.com/jobs?category=design-multimedia" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Diseño &amp; Multimedia ↗</a>
+              <a href="https://www.workana.com/jobs?category=it-programming" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">TI &amp; Web ↗</a>
+            </div>
+          </article>
+
+          <!-- Fiverr -->
+          <article class="job-card" data-hub-cat="freelance">
+            <div class="job-top">
+              <span class="job-badge usd">Servicios Empaquetados</span>
+              <span class="tag">Ingresos Recurrentes</span>
+            </div>
+            <h3>Fiverr</h3>
+            <p>Publica servicios concretos ("Gigs") de retoque fotográfico profesional, vectorización en Corel/Illustrator, planos AutoCAD 2D/3D o edición de Reels/YouTube.</p>
+            <div class="job-links">
+              <a href="https://www.fiverr.com/start_selling" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Crear Perfil Profesional ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plantillas listas para copiar -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Listo para Postular</div>
+          <h2 class="section-title">Mensajes profesionales listos para copiar en 1 clic</h2>
+          <p class="section-desc">Úsalos en LinkedIn, correo electrónico, Workana o Upwork junto al enlace de tu portafolio.</p>
+        </div>
+
+        <div class="pitch-grid">
+          <div class="pitch-box">
+            <h3>Carta de Presentación — Español (LATAM / Perú)</h3>
+            <div class="pitch-pre" id="pitchEs">Hola [Nombre del reclutador / Equipo],
+
+Soy Edwin Ramírez Yarasca, Bachiller en Ingeniería de Sistemas y Computación (2.º puesto en el ranking universitario UPLA) con más de 20 años de experiencia en coordinación de operaciones y soporte TI a nivel nacional (ONPE).
+
+Además de mi base técnica en desarrollo web y bases de datos (SQL Server / Supabase), domino CorelDRAW, Adobe Photoshop, Illustrator, InDesign, AutoCAD 2D/3D y Edición de Video.
+
+Tengo disponibilidad inmediata para modalidad remota. Adjunto mi CV y comparto mi portafolio profesional para que puedan evaluar mis proyectos recientes. Quedo atento para coordinar una breve entrevista.
+
+Saludos cordiales,
+Edwin Ramírez Yarasca
++51 967 013 078 | edwramirezy@gmail.com</div>
+            <button type="button" class="btn btn-primary btn-sm" data-copy-target="pitchEs">Copiar carta en Español</button>
+          </div>
+
+          <div class="pitch-box">
+            <h3>Cover Letter / Pitch — English (Global USD Roles)</h3>
+            <div class="pitch-pre" id="pitchEn">Hello [Hiring Manager / Team],
+
+I am Edwin Ramírez, a Systems Engineering graduate (ranked 2nd in my class) based in Lima, Peru (GMT-5 — US timezone friendly), with 20+ years of experience leading IT support and national operations alongside strong creative proficiency in CorelDRAW, Adobe Photoshop, Illustrator, InDesign, AutoCAD 2D/3D, and Video Editing.
+
+My hybrid background allows me to deliver high-precision visual, CAD, and technical work autonomously and reliably for remote teams. I am available immediately and would welcome the chance to share my portfolio and discuss how I can contribute to your team.
+
+Best regards,
+Edwin Ramírez Yarasca
+edwramirezy@gmail.com | +51 967 013 078</div>
+            <button type="button" class="btn btn-secondary btn-sm" data-copy-target="pitchEn">Copiar carta en Inglés</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guía de Seguridad y Cobros -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Protección &amp; Pagos</div>
+          <h2 class="section-title">Cómo evitar estafas y cobrar seguro desde Perú</h2>
+        </div>
+
+        <div class="safety-grid">
+          <div class="safety-card warn">
+            <h3>Señales de Alerta (Rechaza estas ofertas)</h3>
+            <ul>
+              <li>Nunca pagues "cuotas de inscripción", certificaciones obligatorias ni depósitos para liberar un supuesto pago.</li>
+              <li>Desconfía de entrevistas realizadas únicamente por chat de Telegram o WhatsApp con sueldos irreales sin videollamada.</li>
+              <li>Verifica que el correo del reclutador pertenezca al dominio oficial de la empresa y tenga perfil real en LinkedIn.</li>
+              <li>No envíes foto de tu DNI ni datos bancarios antes de validar a la empresa y firmar un contrato legítimo.</li>
+            </ul>
+          </div>
+
+          <div class="safety-card">
+            <h3>Métodos Confiables para Cobrar en USD desde Perú</h3>
+            <ul>
+              <li><strong>Payoneer:</strong> Muy usado por empresas de EE.UU., Upwork y Workana; permite retirar directo a bancos peruanos (BCP, Interbank, BBVA).</li>
+              <li><strong>Wise / Global66 / Remitly:</strong> Excelente tipo de cambio para transferencias internacionales de clientes directos.</li>
+              <li><strong>Escrow (Upwork / Workana):</strong> En proyectos freelance nuevos, trabaja siempre dentro de la plataforma para asegurar el cobro por hitos.</li>
+              <li><strong>Recibo por Honorarios Electrónico (SUNAT):</strong> Para clientes locales o exportación de servicios formales desde Perú.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) window.lucide.createIcons();
+
+      // Filtros de plataformas
+      const btns = document.querySelectorAll('.hub-filter');
+      const cards = document.querySelectorAll('.job-card');
+      btns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cat = btn.dataset.cat;
+          btns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          cards.forEach((c) => {
+            c.classList.toggle('hidden', cat !== 'all' && c.dataset.hubCat !== cat);
+          });
+        });
+      });
+
+      // Copiar plantillas
+      document.querySelectorAll('[data-copy-target]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const el = document.getElementById(btn.dataset.copyTarget);
+          if (!el) return;
+          try {
+            await navigator.clipboard.writeText(el.textContent.trim());
+            const toast = document.getElementById('toast');
+            toast.textContent = 'Plantilla copiada al portapapeles. ¡Lista para pegar!';
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+          } catch {
+            alert('Selecciona y copia el texto manualmente.');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

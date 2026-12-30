@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio profesional de Edwin Ramírez Yarasca — Bachiller en Ingeniería de Sistemas y Computación, Especialista en Diseño Gráfico (CorelDRAW, Photoshop, Illustrator, InDesign), AutoCAD 2D/3D, Edición de Video y Coordinación de Operaciones TI.">
+  <meta name="author" content="Edwin Zenobio Ramírez Yarasca">
+  <title>Edwin Ramírez | Ingeniería de Sistemas, Diseño Creativo, AutoCAD &amp; Operaciones TI</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (Lucide CDN + fallback inline SVGs for critical controls) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       NAVBAR
+       ====================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="Inicio Edwin Ramírez">
+        <div class="brand-mark">
+          <img src="assets/img/logo-doble-e.png" alt="Logo Doble E — Edwin Ramírez">
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Edwin Ramírez</span>
+          <span class="brand-sub">Sistemas · Diseño · CAD</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#sobre-mi" class="nav-link">Perfil</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#experiencia" class="nav-link">Trayectoria</a>
+        <a href="#formacion" class="nav-link">Formación</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          <i data-lucide="sun" id="themeIcon"></i>
+        </button>
+        <a href="cv.html" class="btn btn-secondary btn-sm nav-cta-desktop">
+          <i data-lucide="file-text" width="16" height="16"></i>
+          CV Ejecutivo
+        </a>
+        <a href="#contacto" class="btn btn-primary btn-sm nav-cta-desktop">
+          Contratar
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Disponible para trabajo Remoto (LATAM / Global) y Presencial · Lima, Perú
+          </div>
+
+          <h1 class="hero-title">
+            Ingeniería de Sistemas, <span class="gold-italic">Diseño Visual</span> y Operaciones de Alto Impacto.
+          </h1>
+
+          <p class="hero-subtitle">
+            Soy <strong>Edwin Zenobio Ramírez Yarasca</strong>, Bachiller en Ingeniería de Sistemas y Computación (<strong>2.º puesto en el ranking universitario</strong>). Integro desarrollo web y bases de datos con dominio creativo en <strong>CorelDRAW, Photoshop, Illustrator, InDesign, AutoCAD 2D/3D y Edición de Video</strong>, respaldado por más de 20 años liderando soporte técnico y operaciones a escala nacional.
+          </p>
+
+          <div class="hero-disciplines" aria-label="Especialidades principales">
+            <span class="discipline-chip"><span class="dot">●</span> CorelDRAW &amp; Adobe Suite</span>
+            <span class="discipline-chip"><span class="dot">●</span> AutoCAD 2D / 3D</span>
+            <span class="discipline-chip"><span class="dot">●</span> Edición de Video</span>
+            <span class="discipline-chip"><span class="dot">●</span> Desarrollo Web &amp; SQL</span>
+            <span class="discipline-chip"><span class="dot">●</span> Coordinación &amp; Soporte TI</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#contacto" class="btn btn-primary">
+              <i data-lucide="send" width="17" height="17"></i>
+              Contactar ahora
+            </a>
+            <a href="#proyectos" class="btn btn-secondary">
+              <i data-lucide="layers" width="17" height="17"></i>
+              Ver portafolio
+            </a>
+            <a href="cv.html" class="btn btn-ghost">
+              <i data-lucide="download" width="17" height="17"></i>
+              Ver / Descargar CV
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">20<span>+</span></span>
+              <span class="metric-label">Años en TI y Operaciones Nacionales</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">2<span>.º</span></span>
+              <span class="metric-label">Puesto Ranking UPLA (de 56)</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">20<span>/20</span></span>
+              <span class="metric-label">Diseño Gráfico, Web y Apps</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-wrapper">
+            <div class="float-card float-card-top">
+              <div class="float-icon">
+                <i data-lucide="award" width="20" height="20"></i>
+              </div>
+              <div>
+                <div class="float-title">Excelencia Académica</div>
+                <div class="float-sub">206/206 créditos · UPLA</div>
+              </div>
+            </div>
+
+            <div class="portrait-frame">
+              <img src="assets/img/edwin-perfil-pro.jpg" alt="Retrato ejecutivo profesional de Edwin Ramírez Yarasca">
+              <div class="portrait-gradient" aria-hidden="true"></div>
+              <div class="portrait-caption">
+                <div>
+                  <div class="portrait-caption-name">Edwin Ramírez Yarasca</div>
+                  <div class="portrait-caption-role">Ing. de Sistemas · Creativo Multidisciplinario</div>
+                </div>
+                <span class="portrait-caption-badge">PERÚ · REMOTO</span>
+              </div>
+            </div>
+
+            <div class="float-card float-card-bottom">
+              <div class="float-icon">
+                <i data-lucide="shield-check" width="20" height="20"></i>
+              </div>
+              <div>
+                <div class="float-title">ONPE · GOECOR &amp; ODPE</div>
+                <div class="float-sub">Soporte &amp; Operaciones (2002–2026)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SOBRE MÍ / PERFIL EJECUTIVO
+         ==================================================================== -->
+    <section class="section section-alt" id="sobre-mi">
+      <div class="container about-grid">
+        <div class="about-photo-card reveal">
+          <img src="assets/img/edwin-editorial-pro.jpg" alt="Edwin Ramírez en estudio ejecutivo de ingeniería y diseño">
+          <div class="about-photo-tag">
+            <i data-lucide="map-pin" width="14" height="14"></i>
+            Lima, Perú · Disponibilidad Inmediata
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="section-kicker">Perfil Ejecutivo</div>
+          <h2 class="section-title">Un puente poco común entre tecnología, diseño profesional y ejecución operativa.</h2>
+
+          <p>
+            A lo largo de mi trayectoria profesional he comprobado que los proyectos más exitosos requieren tanto <strong>rigor técnico</strong> como <strong>comunicación visual clara</strong>. Como Bachiller en Ingeniería de Sistemas y Computación con formación complementaria en Administración de Empresas (UNCP), abordo cada desafío con visión integral: desde el diseño de la arquitectura de datos hasta la entrega estética final.
+          </p>
+          <p>
+            He liderado equipos y centros de soporte crítico en la <strong>Oficina Nacional de Procesos Electorales (ONPE)</strong> durante más de dos décadas —incluyendo las Elecciones Generales 2026—, ejercido la docencia técnica y jefatura de cómputo en <strong>SIDEEX PERÚ</strong>, y desarrollado proyectos de software, identidad visual, dibujo técnico en <strong>AutoCAD 2D/3D</strong> y producción audiovisual.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <div class="pillar-icon"><i data-lucide="pen-tool" width="22" height="22"></i></div>
+              <h4>Diseño Gráfico &amp; Editorial</h4>
+              <p>Identidad de marca, retoque, vectores y maquetación en CorelDRAW, Photoshop, Illustrator e InDesign.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon"><i data-lucide="compass" width="22" height="22"></i></div>
+              <h4>AutoCAD 2D/3D &amp; Video</h4>
+              <p>Planos técnicos precisos certificados en PROCEDAT y edición audiovisual dinámica orientada a resultados.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon"><i data-lucide="code-2" width="22" height="22"></i></div>
+              <h4>Sistemas, Web &amp; Datos</h4>
+              <p>Desarrollo web moderno, SQL Server, Supabase, seguridad de bases de datos y arquitectura de software.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon"><i data-lucide="users" width="22" height="22"></i></div>
+              <h4>Liderazgo &amp; Soporte TI</h4>
+              <p>Dirección de centros de soporte, monitoreo nacional, capacitación de equipos y gestión logística.</p>
+            </div>
+          </div>
+
+          <a href="#habilidades" class="btn btn-secondary">
+            Explorar matriz de herramientas
+            <i data-lucide="arrow-right" width="16" height="16"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MATRIZ DE HABILIDADES (INTERACTIVA POR CATEGORÍA)
+         ==================================================================== -->
+    <section class="section" id="habilidades">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">Stack &amp; Competencias</div>
+          <h2 class="section-title">Dominio técnico y creativo orientado a resultados</h2>
+          <p class="section-desc">
+            Herramientas profesionales verificadas en producción real para entornos remotos, agencias digitales, empresas de ingeniería y áreas de TI.
+          </p>
+        </div>
+
+        <div class="tabs-bar reveal" role="tablist" aria-label="Categorías de habilidades">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="diseno">
+            <i data-lucide="palette" width="16" height="16"></i>
+            Diseño Gráfico &amp; Editorial
+          </button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="cad-video">
+            <i data-lucide="video" width="16" height="16"></i>
+            AutoCAD &amp; Edición de Video
+          </button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="sistemas">
+            <i data-lucide="terminal" width="16" height="16"></i>
+            Ingeniería, Web &amp; Bases de Datos
+          </button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="gestion">
+            <i data-lucide="briefcase" width="16" height="16"></i>
+            Operaciones, Soporte TI &amp; Gestión
+          </button>
+        </div>
+
+        <!-- Panel 1: Diseño Gráfico & Editorial -->
+        <div class="skills-panel active" id="panel-diseno" role="tabpanel">
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-cdr">Cdr</div>
+              <span class="skill-level">Avanzado</span>
+            </div>
+            <h3>CorelDRAW</h3>
+            <p>Diseño vectorial de precisión, creación de logotipos, gigantografías, empaques, papelería corporativa y artes finales listos para imprenta.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 94%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-ps">Ps</div>
+              <span class="skill-level">Avanzado</span>
+            </div>
+            <h3>Adobe Photoshop</h3>
+            <p>Retoque fotográfico profesional, fotomontaje creativo, restauración de imágenes, corrección de color, efectos de dispersión y piezas para redes sociales.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 95%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-ai">Ai</div>
+              <span class="skill-level">Avanzado</span>
+            </div>
+            <h3>Adobe Illustrator</h3>
+            <p>Identidad visual escalable, ilustración vectorial moderna, sistemas de iconografía, branding corporativo y gráficos vectoriales para web y print.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-id">Id</div>
+              <span class="skill-level">Profesional</span>
+            </div>
+            <h3>Adobe InDesign</h3>
+            <p>Maquetación editorial profesional de catálogos, revistas digitales, informes técnicos, dossiers ejecutivos, manuales corporativos y PDFs interactivos.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </article>
+        </div>
+
+        <!-- Panel 2: AutoCAD & Video -->
+        <div class="skills-panel" id="panel-cad-video" role="tabpanel">
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-cad">CAD</div>
+              <span class="skill-level">Certificado 2D/3D</span>
+            </div>
+            <h3>AutoCAD 2D y 3D</h3>
+            <p>Elaboración e interpretación de planos técnicos arquitectónicos e industriales, acotado normativo, capas, bloques dinámicos y modelado 3D (Certificado PROCEDAT PERÚ).</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-vid">VID</div>
+              <span class="skill-level">Profesional</span>
+            </div>
+            <h3>Edición de Video</h3>
+            <p>Montaje narrativo, corte dinámico, subtitulado, corrección de color, ecualización básica de audio y producción de videos corporativos, educativos y Reels/YouTube.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-gold">UI</div>
+              <span class="skill-level">Destacado</span>
+            </div>
+            <h3>Diseño Digital &amp; UX/UI</h3>
+            <p>Prototipado de interfaces web y móviles centradas en el usuario, mockups de presentación y diseño visual calificado con 20/20 en talleres universitarios.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 89%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-tech">3D</div>
+              <span class="skill-level">Técnico</span>
+            </div>
+            <h3>Documentación &amp; Planimetría</h3>
+            <p>Digitalización de planos físicos a formato CAD, preparación de láminas para ploteo, informes visuales y presentaciones de proyectos de ingeniería.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </article>
+        </div>
+
+        <!-- Panel 3: Ingeniería, Web & Bases de Datos -->
+        <div class="skills-panel" id="panel-sistemas" role="tabpanel">
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-tech">WEB</div>
+              <span class="skill-level">20/20 UPLA</span>
+            </div>
+            <h3>HTML5, CSS3 &amp; JavaScript</h3>
+            <p>Desarrollo de sitios web responsivos, interfaces modernas con tema claro/oscuro, paneles administrativos, interactividad y buenas prácticas de accesibilidad.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-gold">SQL</div>
+              <span class="skill-level">19/20 UPLA</span>
+            </div>
+            <h3>SQL Server, MySQL &amp; Supabase</h3>
+            <p>Modelado relacional, seguridad de bases de datos, autenticación y políticas RLS en Supabase, respaldos automatizados (Full/Log) y recuperación ante desastres.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-tech">PHP</div>
+              <span class="skill-level">Full-Stack</span>
+            </div>
+            <h3>Backend PHP &amp; Seguridad Web</h3>
+            <p>Implementación de sistemas con inicio de sesión, gestión de roles, cifrado de datos sensibles, conexión a bases de datos y automatización con PowerShell.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-gold">ARQ</div>
+              <span class="skill-level">18/20 UPLA</span>
+            </div>
+            <h3>Arquitectura de Software &amp; TI</h3>
+            <p>Diseño de patrones arquitectónicos, gobierno de TI, planeamiento informático, inteligencia de negocios y estándares de calidad de software.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </article>
+        </div>
+
+        <!-- Panel 4: Operaciones, Soporte TI & Gestión -->
+        <div class="skills-panel" id="panel-gestion" role="tabpanel">
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-gold">TI</div>
+              <span class="skill-level">+20 Años</span>
+            </div>
+            <h3>Coordinación de Soporte TI</h3>
+            <p>Dirección de centros de soporte técnico (ONPE GOECOR), resolución de incidencias críticas en tiempo real, mesa de ayuda N1/N2 y verificación tecnológica (MINEDU).</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 98%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-tech">OPS</div>
+              <span class="skill-level">Nacional</span>
+            </div>
+            <h3>Operaciones &amp; Logística</h3>
+            <p>Coordinación distrital y regional en procesos nacionales de alta exigencia, gestión de inventarios, despliegue de personal y control de cumplimiento.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 96%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-cdr">MS</div>
+              <span class="skill-level">160h Cert.</span>
+            </div>
+            <h3>Ofimática Avanzada</h3>
+            <p>Dominio certificado en Microsoft Excel avanzado, Access, Word y PowerPoint para análisis de datos, reportes gerenciales y automatización administrativa.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 95%;"></div></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <div class="skill-badge-icon badge-vid">DOC</div>
+              <span class="skill-level">Liderazgo</span>
+            </div>
+            <h3>Capacitación &amp; Docencia</h3>
+            <p>Experiencia como Docente de Computación e Informática, Jefe de Centro de Cómputo (SIDEEX PERÚ) y Jefe de RR.HH. / Capacitación organizacional.</p>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PROYECTOS DESTACADOS (FILTRABLE + LIGHTBOX)
+         ==================================================================== -->
+    <section class="section section-alt" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">Portafolio Seleccionado</div>
+          <h2 class="section-title">Proyectos reales en software, diseño creativo y operaciones TI</h2>
+          <p class="section-desc">
+            Selección de trabajos propios que reflejan versatilidad técnica, estética cuidada y experiencia comprobada en campo. Haz clic en cualquier imagen para verla en detalle.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" aria-label="Filtrar proyectos">
+          <button class="filter-btn active" type="button" data-filter="all">Todos</button>
+          <button class="filter-btn" type="button" data-filter="web">Desarrollo Web &amp; BD</button>
+          <button class="filter-btn" type="button" data-filter="diseno">Diseño Gráfico &amp; CAD</button>
+          <button class="filter-btn" type="button" data-filter="operaciones">Operaciones &amp; Soporte TI</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyecto 1: ERY_CURSOS -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-media" data-lightbox-img="assets/img/logo-upla.png" data-lightbox-title="Plataforma Educativa ERY_CURSOS — Arquitectura de Software" data-lightbox-desc="Plataforma web educativa completa con autenticación Supabase, 4 roles de usuario (Administrador, Evaluador, Asistente y Estudiante), seguimiento de progreso en tiempo real, almacenamiento de entregables y asistente virtual EDW Bot.">
+              <div class="code-visual">
+                <div class="code-visual-header">
+                  <div class="window-dots"><span></span><span></span><span></span></div>
+                  <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #f0d068;">ERY_CURSOS · LMS</span>
+                </div>
+                <div class="code-visual-body">
+                  <div><span class="hl-gold">platform</span>: "Arquitectura de Software"</div>
+                  <div><span class="hl-blue">auth</span>: Supabase Auth + RLS Security</div>
+                  <div><span class="hl-green">roles</span>: [Admin, Evaluador, Asistente, Est.]</div>
+                  <div><span class="hl-blue">features</span>: DarkMode, EDW Bot, 4 Unidades</div>
+                </div>
+              </div>
+              <span class="project-cat-badge">Web · Supabase</span>
+            </div>
+            <div class="project-body">
+              <h3>Plataforma Educativa ERY_CURSOS</h3>
+              <p>Aplicación web académica para Arquitectura de Software con autenticación real en Supabase, políticas RLS, dashboards por rol, gestión de entregas y chatbot asistente EDW Bot.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5 / CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Supabase</span>
+                <span class="tag">UX / UI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: Arte Photoshop Dispersión -->
+          <article class="project-card reveal" data-category="diseno">
+            <div class="project-media contain-media" data-lightbox-img="assets/img/arte-photoshop-dispersion.png" data-lightbox-title="Arte Digital — Efecto Dispersión en Adobe Photoshop" data-lightbox-desc="Fotomontaje artístico de autoría propia realizado en Adobe Photoshop mediante máscaras de capa, pinceles geométricos personalizados, fragmentación controlada y ajuste tonal.">
+              <img src="assets/img/arte-photoshop-dispersion.png" alt="Arte digital efecto dispersión en Adobe Photoshop por Edwin Ramírez">
+              <span class="project-cat-badge">Adobe Photoshop</span>
+              <span class="project-zoom-hint" aria-hidden="true"><i data-lucide="maximize-2" width="15" height="15"></i></span>
+            </div>
+            <div class="project-body">
+              <h3>Arte Digital — Efecto Dispersión</h3>
+              <p>Composición de manipulación fotográfica avanzada creada en Adobe Photoshop aplicando máscaras vectoriales, partículas geométricas y fusión selectiva de color.</p>
+              <div class="project-tags">
+                <span class="tag">Photoshop</span>
+                <span class="tag">Fotomontaje</span>
+                <span class="tag">Retoque Digital</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Branding DOBLE E + Mockup Móvil -->
+          <article class="project-card reveal" data-category="diseno">
+            <div class="project-media contain-media" data-lightbox-img="assets/img/mockup-movil.png" data-lightbox-title="Identidad Visual DOBLE E &amp; Prototipo Móvil" data-lightbox-desc="Diseño del monograma geométrico DOBLE E (CorelDRAW / Illustrator) aplicado a un prototipo móvil responsive de portafolio personal.">
+              <img src="assets/img/mockup-movil.png" alt="Prototipo móvil e identidad visual DOBLE E">
+              <span class="project-cat-badge">Branding &amp; UI</span>
+              <span class="project-zoom-hint" aria-hidden="true"><i data-lucide="maximize-2" width="15" height="15"></i></span>
+            </div>
+            <div class="project-body">
+              <h3>Identidad "DOBLE E" &amp; UI Móvil</h3>
+              <p>Desarrollo de identidad visual minimalista geométrica y diseño de interfaz móvil para presentación personal, integrando diseño vectorial y experiencia de usuario.</p>
+              <div class="project-tags">
+                <span class="tag">CorelDRAW</span>
+                <span class="tag">Illustrator</span>
+                <span class="tag">Prototipo UI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 4: Operaciones ONPE Lima Sur (Foto Restaurada) -->
+          <article class="project-card reveal" data-category="operaciones">
+            <div class="project-media" data-lightbox-img="assets/img/operaciones-onpe-lima-pro.jpg" data-lightbox-title="Coordinación de Operaciones — ONPE ODPE Lima Sur" data-lightbox-desc="Dirección y coordinación operativa en la Oficina Descentralizada de Procesos Electorales (ODPE Lima Sur — San Juan de Miraflores), gestionando despliegue técnico, logística y equipos de campo.">
+              <img src="assets/img/operaciones-onpe-lima-pro.jpg" alt="Edwin Ramírez liderando Operaciones en ONPE Lima Sur">
+              <span class="project-cat-badge">Operaciones · ONPE</span>
+              <span class="project-zoom-hint" aria-hidden="true"><i data-lucide="maximize-2" width="15" height="15"></i></span>
+            </div>
+            <div class="project-body">
+              <h3>Coordinación de Operaciones — ONPE Lima</h3>
+              <p>Planificación, supervisión y ejecución operativa en procesos electorales metropolitanos y distritales (ODPE Lima Sur, Tarma 2026, Huancayo, Chanchamayo y Huancavelica).</p>
+              <div class="project-tags">
+                <span class="tag">Gestión Operativa</span>
+                <span class="tag">Liderazgo</span>
+                <span class="tag">Logística</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 5: Equipo Centro de Soporte GOECOR (Foto Restaurada) -->
+          <article class="project-card reveal" data-category="operaciones">
+            <div class="project-media" data-lightbox-img="assets/img/equipo-soporte-onpe-pro.jpg" data-lightbox-title="Coordinación del Centro de Soporte — ONPE GOECOR" data-lightbox-desc="Liderazgo del equipo multidisciplinario del Centro de Soporte GOECOR en ONPE, asegurando continuidad operativa, atención de incidentes críticos y seguimiento en tiempo real a nivel nacional.">
+              <img src="assets/img/equipo-soporte-onpe-pro.jpg" alt="Equipo del Centro de Soporte GOECOR ONPE">
+              <span class="project-cat-badge">Centro de Soporte TI</span>
+              <span class="project-zoom-hint" aria-hidden="true"><i data-lucide="maximize-2" width="15" height="15"></i></span>
+            </div>
+            <div class="project-body">
+              <h3>Dirección Centro de Soporte GOECOR</h3>
+              <p>Coordinación de mesa de soporte nacional y monitoreo continuo (2018–2022), liderando equipos de atención técnica para garantizar cero interrupciones durante jornadas críticas.</p>
+              <div class="project-tags">
+                <span class="tag">Soporte TI N1/N2</span>
+                <span class="tag">Monitoreo</span>
+                <span class="tag">Gestión de Equipos</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 6: Seguridad BD Farmacia & Sistema PHP -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-media" data-lightbox-img="assets/img/edwin-editorial-pro.jpg" data-lightbox-title="Seguridad de Bases de Datos SQL Server &amp; Sistema Web PHP" data-lightbox-desc="Arquitectura de respaldo y recuperación ante desastres para la base de datos Farmacia en SQL Server (Full Backup, Transaction Log, automatización PowerShell) y aplicación web PHP con cifrado y control de sesiones.">
+              <div class="code-visual">
+                <div class="code-visual-header">
+                  <div class="window-dots"><span></span><span></span><span></span></div>
+                  <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #38bdf8;">SQL SERVER · PHP SEC</span>
+                </div>
+                <div class="code-visual-body">
+                  <div><span class="hl-gold">RESTORE DATABASE</span> Farmacia</div>
+                  <div><span class="hl-blue">FROM</span> FarmaciaBackup <span class="hl-green">WITH NORECOVERY</span>;</div>
+                  <div><span class="hl-gold">RESTORE LOG</span> FarmaciaLogBackup;</div>
+                  <div><span class="hl-green">// + Auth PHP + Cifrado de datos</span></div>
+                </div>
+              </div>
+              <span class="project-cat-badge">SQL Server · Seguridad</span>
+            </div>
+            <div class="project-body">
+              <h3>Seguridad BD Farmacia &amp; Sistema PHP</h3>
+              <p>Diseño de planes de backup completo y log de transacciones en SQL Server con scripts PowerShell, junto a un sistema web en PHP con autenticación segura y encriptación de registros.</p>
+              <div class="project-tags">
+                <span class="tag">SQL Server</span>
+                <span class="tag">PowerShell</span>
+                <span class="tag">PHP / MySQL</span>
+                <span class="tag">Backup &amp; Restore</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TRAYECTORIA PROFESIONAL (CONSOLIDADA Y FILTRABLE)
+         ==================================================================== -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">Trayectoria Comprobada</div>
+          <h2 class="section-title">Más de 20 años liderando tecnología, soporte y operaciones</h2>
+          <p class="section-desc">
+            Experiencia consolidada por etapas estratégicas para facilitar la revisión ejecutiva de reclutadores y líderes de proyecto.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" aria-label="Filtrar experiencia laboral">
+          <button class="filter-btn exp-filter active" type="button" data-exp="all">Toda la trayectoria</button>
+          <button class="filter-btn exp-filter" type="button" data-exp="soporte">Soporte TI &amp; Sistemas</button>
+          <button class="filter-btn exp-filter" type="button" data-exp="operaciones">Operaciones &amp; ONPE</button>
+          <button class="filter-btn exp-filter" type="button" data-exp="gestion">Docencia, Logística &amp; Proyectos</button>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal" data-exp-cat="operaciones">
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role">Coordinador Distrital — Elecciones Generales 2026</h3>
+                <div class="timeline-org">Oficina Nacional de Procesos Electorales (ONPE) · ODPE Tarma</div>
+              </div>
+              <span class="timeline-period">Ene 2026 – Abr 2026</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Dirección integral de operaciones distritales, coordinación de personal de campo y cumplimiento de cronogramas críticos en Elecciones Generales 2026.</li>
+              <li>Gestión de reportes operativos, verificación de locales y articulación logística con sede central.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal" data-exp-cat="soporte">
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role">Coordinador y Asistente del Centro de Soporte — GOECOR</h3>
+                <div class="timeline-org">Oficina Nacional de Procesos Electorales (ONPE) · Sede Central Lima</div>
+              </div>
+              <span class="timeline-period">2018 – 2022</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Promovido de Asistente de Soporte T1 a <strong>Coordinador del Centro de Soporte GOECOR</strong> durante múltiples procesos electorales consecutivos (2021–2022).</li>
+              <li>Liderazgo del equipo de soporte técnico y operativo, atención de incidencias a escala nacional, monitoreo de indicadores y verificación de locales de votación.</li>
+              <li>También desempeñó funciones de Coordinador Distrital SEA (2019) y Supervisor EIB en Evaluación Piloto MINEDU (Consorcio Universidad ESAN – Prisma, 2019).</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal" data-exp-cat="gestion">
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role">Jefe de Centro de Cómputo &amp; Docente en Computación e Informática</h3>
+                <div class="timeline-org">SIDEEX PERÚ · Ministerio de Educación (OTIC)</div>
+              </div>
+              <span class="timeline-period">Nov 2016 – Ene 2018</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Administración integral del Centro de Cómputo y dictado de cursos técnicos de computación, herramientas digitales y ofimática en SIDEEX PERÚ (2017–2018).</li>
+              <li>Verificador de Equipos Informáticos y Tecnológicos en la Oficina de Tecnologías de la Información y Comunicación (OTIC) del Ministerio de Educación (2016).</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal" data-exp-cat="operaciones">
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role">Coordinador de Operaciones, Monitoreo y Evaluador de Gestión</h3>
+                <div class="timeline-org">ONPE — ODPE Lima Sur, GOECOR, ORC Ica, Pisco, Huamanga &amp; Junín</div>
+              </div>
+              <span class="timeline-period">2013 – 2016</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Coordinador de Operaciones en ODPE Lima Sur (San Juan de Miraflores) para las Nuevas Elecciones Municipales de Lima Metropolitana.</li>
+              <li>Asistente de Monitoreo y Control (Elecciones Generales 2016), Evaluador de Gestión (ODPE Huamanga), Asistente de Operaciones (ORC Ica) y Coordinador Técnico de Mesa (Pisco).</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal" data-exp-cat="gestion">
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role">Jefe de Proyectos, Logística y Recursos Humanos</h3>
+                <div class="timeline-org">COMALSEN S.R.L. · MANTTO S.A.C. · JR Servicios Mineros S.A.C.</div>
+              </div>
+              <span class="timeline-period">2007 – 2012</span>
+            </div>
+            <ul class="timeline-list">
+              <li><strong>COMALSEN S.R.L. (2010–2012):</strong> Proyectista y Jefe del Área de Proyectos y Logística, integrando documentación técnica, planificación y abastecimiento.</li>
+              <li><strong>MANTTO S.A.C. (2009–2010):</strong> Jefe Encargado del Área de Logística en mantenimiento, construcción y proyectos generales.</li>
+              <li><strong>JR Servicios Mineros S.A.C. (2007–2009):</strong> Jefe de RR.HH. y Área de Capacitación (comunicación organizacional, coaching y cultura de equipo).</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal" data-exp-cat="soporte">
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role">Jefe de Centro de Cómputo, Soporte Técnico &amp; Coordinación Logística</h3>
+                <div class="timeline-org">DISA Electro Centro S.A. · RESET PC · ONPE (Huancayo / Satipo / Jauja)</div>
+              </div>
+              <span class="timeline-period">2001 – 2006</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Jefe Encargado del Centro de Cómputo e Inventario de Sistemas en DISA Contratistas Generales Electro Centro S.A. (Huancayo – Huancavelica).</li>
+              <li>Soporte técnico especializado de hardware y software en RESET PC Soluciones Informáticas, Asistente de Cómputo y Coordinador Logístico / Sub Sede en ONPE.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FORMACIÓN ACADÉMICA & CERTIFICACIONES
+         ==================================================================== -->
+    <section class="section section-alt" id="formacion">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">Respaldo Académico</div>
+          <h2 class="section-title">Formación universitaria sobresaliente y certificaciones técnicas</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card featured reveal">
+            <div class="edu-top">
+              <div class="edu-logo">
+                <img src="assets/img/logo-upla.png" alt="Logo Universidad Peruana Los Andes">
+              </div>
+              <span class="edu-badge">2.º Puesto Ranking</span>
+            </div>
+            <h3>Bachiller en Ingeniería de Sistemas y Computación</h3>
+            <div class="edu-inst">Universidad Peruana "Los Andes" (UPLA) — Huancayo</div>
+            <p class="edu-meta">
+              10/10 ciclos concluidos · 206/206 créditos aprobados · Promedio Ponderado Acumulado: <strong>14.592</strong> (2.º de 56 estudiantes).
+            </p>
+            <div class="grade-pills">
+              <span class="grade-pill">Diseño Gráfico I y II: 20</span>
+              <span class="grade-pill">Diseño Web II: 20</span>
+              <span class="grade-pill">Desarrollo Apps: 20</span>
+              <span class="grade-pill">Base de Datos II: 19</span>
+              <span class="grade-pill">Arquitectura SW: 18</span>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <div class="float-icon"><i data-lucide="building-2" width="22" height="22"></i></div>
+              <span class="edu-badge">Gestión Empresarial</span>
+            </div>
+            <h3>Administración de Empresas (VI Ciclo)</h3>
+            <div class="edu-inst">Universidad Nacional del Centro del Perú (UNCP)</div>
+            <p class="edu-meta">
+              Base sólida en planeamiento estratégico, logística, gestión de talento humano, análisis financiero y organización empresarial aplicada a proyectos de tecnología.
+            </p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <div class="float-icon"><i data-lucide="badge-check" width="22" height="22"></i></div>
+              <span class="edu-badge">Certificaciones</span>
+            </div>
+            <h3>Especialización Técnica en CAD &amp; Ofimática</h3>
+            <div class="edu-inst">CETPRO PROCEDAT PERÚ (R.D. DRE-Huancayo)</div>
+            <p class="edu-meta">
+              • <strong>AutoCAD 2D y 3D</strong> — Dibujo técnico y modelado.<br>
+              • <strong>Ofimática Avanzada (160 horas)</strong> — Microsoft Word, Excel, Access y PowerPoint.<br>
+              • Formación secundaria: Colegio Particular "Salesiano Santa Rosa" — Huancayo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SERVICIOS PARA EMPLEADORES Y CLIENTES REMOTOS
+         ==================================================================== -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">Propuesta de Valor</div>
+          <h2 class="section-title">¿Cómo puedo aportar valor inmediato a tu equipo o empresa?</h2>
+          <p class="section-desc">
+            Disponible para contratación remota full-time, part-time o por proyecto en Perú, Latinoamérica y clientes internacionales.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><i data-lucide="brush" width="22" height="22"></i></div>
+            <h3>Diseño Gráfico, Branding &amp; Editorial</h3>
+            <p>Creación de identidades visuales, retoque de fotografía corporativa, catálogos, presentaciones ejecutivas y material digital para marcas.</p>
+            <div class="service-deliverables">
+              <span class="tag">CorelDRAW</span>
+              <span class="tag">Photoshop</span>
+              <span class="tag">Illustrator</span>
+              <span class="tag">InDesign</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i data-lucide="clapperboard" width="22" height="22"></i></div>
+            <h3>Planos AutoCAD 2D/3D &amp; Edición de Video</h3>
+            <p>Digitalización y elaboración de planos técnicos en AutoCAD 2D/3D, más producción y edición ágil de videos corporativos, educativos y redes sociales.</p>
+            <div class="service-deliverables">
+              <span class="tag">AutoCAD 2D/3D</span>
+              <span class="tag">Edición Video</span>
+              <span class="tag">Postproducción</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i data-lucide="server" width="22" height="22"></i></div>
+            <h3>Soporte TI Remoto, Web &amp; Operaciones</h3>
+            <p>Coordinación de mesas de ayuda TI, desarrollo de landing pages y plataformas web, administración de bases de datos SQL/Supabase y gestión operativa.</p>
+            <div class="service-deliverables">
+              <span class="tag">Help Desk TI</span>
+              <span class="tag">Web &amp; SQL</span>
+              <span class="tag">Coordinación</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CONTACTO DIRECTO
+         ==================================================================== -->
+    <section class="section section-alt" id="contacto">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <div class="section-kicker">Contacto Directo</div>
+          <h2 class="section-title">Hablemos sobre tu próxima vacante o proyecto</h2>
+          <p class="section-desc">
+            Respondo rápidamente a propuestas laborales remotas, presenciales en Lima o proyectos freelance. Elige el canal que prefieras:
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-icon"><i data-lucide="mail" width="20" height="20"></i></div>
+                <div>
+                  <div class="contact-label">Correo Electrónico</div>
+                  <a href="mailto:edwramirezy@gmail.com" class="contact-val">edwramirezy@gmail.com</a>
+                </div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="edwramirezy@gmail.com">Copiar</button>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-icon"><i data-lucide="phone" width="20" height="20"></i></div>
+                <div>
+                  <div class="contact-label">WhatsApp / Teléfono</div>
+                  <a href="https://wa.me/51967013078?text=Hola%20Edwin%2C%20vi%20tu%20portafolio%20profesional%20y%20me%20gustar%C3%ADa%20conversar%20contigo." target="_blank" rel="noopener noreferrer" class="contact-val">+51 967 013 078</a>
+                </div>
+              </div>
+              <a href="https://wa.me/51967013078?text=Hola%20Edwin%2C%20vi%20tu%20portafolio%20profesional%20y%20me%20gustar%C3%ADa%20conversar%20contigo." target="_blank" rel="noopener noreferrer" class="copy-btn">WhatsApp</a>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-icon"><i data-lucide="globe" width="20" height="20"></i></div>
+                <div>
+                  <div class="contact-label">Ubicación &amp; Modalidad</div>
+                  <div class="contact-val">Lima, Perú · Remoto LATAM / Global</div>
+                </div>
+              </div>
+              <span class="tag" style="color: var(--accent-success); border-color: rgba(16,185,129,0.3);">Inmediata</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Nombre o Empresa</label>
+                <input type="text" id="senderName" class="form-control" placeholder="Ej. María López — Tech Studio" required>
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Correo electrónico</label>
+                <input type="email" id="senderEmail" class="form-control" placeholder="tu@empresa.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="senderSubject">Área de interés</label>
+              <select id="senderSubject" class="form-control">
+                <option value="Oportunidad Laboral Remota / Presencial">Oportunidad Laboral (Remoto / Presencial)</option>
+                <option value="Diseño Gráfico (CorelDRAW / Photoshop / Illustrator / InDesign)">Diseño Gráfico &amp; Editorial</option>
+                <option value="Planos en AutoCAD 2D/3D">AutoCAD 2D y 3D</option>
+                <option value="Edición de Video">Edición de Video</option>
+                <option value="Soporte TI / Desarrollo Web y Bases de Datos">Soporte TI / Desarrollo Web &amp; BD</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Mensaje</label>
+              <textarea id="senderMessage" class="form-control" placeholder="Cuéntame sobre el puesto, modalidad o proyecto que tienes en mente..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <i data-lucide="mail" width="16" height="16"></i>
+                Enviar por Correo
+              </button>
+              <button type="button" id="sendWhatsappBtn" class="btn btn-secondary">
+                <i data-lucide="message-circle" width="16" height="16"></i>
+                Enviar por WhatsApp
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand">
+          <div class="brand-mark">
+            <img src="assets/img/logo-doble-e.png" alt="Logo Doble E">
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Edwin Zenobio Ramírez Yarasca</span>
+            <span class="brand-sub">Ingeniería de Sistemas · Diseño Creativo · AutoCAD</span>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#experiencia">Trayectoria</a>
+          <a href="cv.html">CV Imprimible</a>
+          <a href="empleos-remotos.html" title="Directorio curado de plataformas confiables de empleo remoto">Centro de Empleo Remoto ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Edwin Ramírez Yarasca (DOBLE E). Todos los derechos reservados.</span>
+        <span>Lima, Perú · Disponible para equipos remotos globales</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="lightboxClose" type="button" aria-label="Cerrar vista ampliada">
+        <i data-lucide="x" width="18" height="18"></i>
+      </button>
+      <div class="modal-image-wrap">
+        <img id="lightboxImg" src="" alt="Vista ampliada del proyecto">
+      </div>
+      <div class="modal-caption">
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
